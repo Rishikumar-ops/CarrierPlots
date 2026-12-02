@@ -1,0 +1,3760 @@
+{
+  "timestamp": "2026-11-30T17:13:48.993Z",
+  "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+  "eventCount": 176,
+  "events": [
+    {
+      "timestamp": "2026-11-30T16:59:02.791Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "Untitled-1",
+      "relativePath": "Untitled-1",
+      "language": "plaintext",
+      "lineCount": 1,
+      "isDirty": false,
+      "isUntitled": true,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T16:59:03.055Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "Untitled-1",
+      "relativePath": "Untitled-1",
+      "language": "plaintext",
+      "lineCount": 1,
+      "isDirty": true,
+      "isUntitled": true,
+      "cursorPosition": {
+        "line": 0,
+        "character": 0
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T16:59:03.120Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "Untitled-1",
+      "relativePath": "Untitled-1",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:01:57.387Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:02:03.129Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "Untitled-1",
+      "relativePath": "Untitled-1",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:02:06.256Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\README.md",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\README.md",
+      "language": "markdown",
+      "lineCount": 21,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:02:07.598Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\README.md",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\README.md",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:02:07.846Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\server.ts",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\server.ts",
+      "language": "typescript",
+      "lineCount": 898,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:02:16.331Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:02:16.419Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\server.ts",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\server.ts",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:02:19.615Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "language": "jsonc",
+      "lineCount": 28,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:02:20.795Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\vite.config.ts",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\vite.config.ts",
+      "language": "typescript",
+      "lineCount": 23,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:02:21.291Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\vite.config.ts",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\vite.config.ts",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:06.417Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\README.md",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\README.md",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:14.103Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:14.137Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\server.ts",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\server.ts",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:14.137Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "debugging_session_end",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\server.ts",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\server.ts",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:14.137Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:14.435Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\vite.config.ts",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\vite.config.ts",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:19.715Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:22.398Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 38
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:22.403Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 38
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:22.746Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 37
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:22.988Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 36
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:23.203Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 35
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:23.404Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 34
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:23.914Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 33
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:23.956Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 32
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:23.978Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 31
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.007Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 30
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.036Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 29
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.067Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 28
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.123Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 27
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.186Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.187Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 26
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.189Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 25
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.287Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 24
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.506Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 23
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.702Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 22
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:24.906Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 21
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:25.099Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 20
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:25.298Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 19
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:25.570Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 18
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:25.962Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 17
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:26.920Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 16
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "P",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:29.016Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 17
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "a",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:29.601Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 18
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "t",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:29.884Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 19
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "h",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:30.312Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 20
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "w",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:30.609Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 21
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "i",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:30.788Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 22
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "s",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:30.993Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 23
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "e",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:32.109Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 24
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "_",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:34.501Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 25
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "s",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:34.559Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:05:34.663Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 26
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "o",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:34.904Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 27
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "l",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:35.196Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 28
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "u",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:35.491Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 29
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "t",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:35.630Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 30
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "i",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:35.812Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 31
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "o",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:36.812Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 32
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "n",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:40.915Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 33
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 1,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "s",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:40.947Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 12,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 34
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 3,
+          "rangeLength": 0,
+          "lineCountDelta": 1,
+          "likelyAI": false,
+          "changeText": "\n  ",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:42.485Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 12,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 2,
+        "character": 2
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 2,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:48.499Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 2,
+        "character": 0
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:05:48.549Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:06:25.254Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:06:25.257Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "debugging_session_end",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\tsconfig.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:07:55.357Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\index.html",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\index.html",
+      "language": "html",
+      "lineCount": 34,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:07:59.966Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\index.html",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\index.html",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:08:00.017Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:08:00.075Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:08:07.843Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 43
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:07.846Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 43
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.354Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 42
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.387Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 41
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.414Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 40
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.443Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 39
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.475Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 38
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.513Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 37
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.538Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 36
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.565Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 35
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.596Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 34
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.626Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 33
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.659Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 32
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.695Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 31
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.724Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 30
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.757Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 29
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.794Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 28
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.819Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 27
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.845Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 26
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.894Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 25
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.907Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 24
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.936Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 23
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:08.966Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 22
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:09.138Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 21
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:09.361Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 20
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:09.559Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 19
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:09.770Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 18
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:09.996Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 17
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:10.238Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 16
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:10.301Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:08:10.539Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 15
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:10.693Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 14
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:10.986Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 13
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:11.455Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 12
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:15.875Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 35
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:16.467Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 34
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:16.967Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 33
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:16.996Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 32
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.026Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 31
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.059Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 30
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.092Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 29
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.124Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 28
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.148Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 27
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.179Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 26
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.209Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 25
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.240Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 24
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.361Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 23
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.574Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 22
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:17.956Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 21
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:18.157Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 20
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:18.374Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 19
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:18.558Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 18
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:18.752Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 17
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:18.986Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 16
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:19.156Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 15
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:19.380Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 14
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:19.859Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 13
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:20.559Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 13
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:20.617Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:08:20.911Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 12
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 1,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:08:45.503Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 11
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:08:45.507Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "json",
+      "lineCount": 8,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 1,
+        "character": 11
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:08:45.589Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:10.008Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 7,
+        "character": 1
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:10.009Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "json",
+      "lineCount": 11,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 7,
+        "character": 1
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:10.060Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:26.466Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:26.473Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:31.907Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "language": "json",
+      "lineCount": 47,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:32.332Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:50.322Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:50.323Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:55.259Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "relativePath": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "language": "jsonc",
+      "lineCount": 5,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:55.265Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "relativePath": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "language": "jsonc",
+      "lineCount": 6,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 7,
+        "character": 1
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 82,
+          "rangeLength": 43,
+          "lineCountDelta": 1,
+          "likelyAI": false,
+          "changeText": "    \"claudeCode.preferredLocation\": \"panel\",\r\n    \"redhat.telemetry.enabled\": true",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:09:55.267Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "relativePath": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "language": "jsonc",
+      "lineCount": 6,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 7,
+        "character": 1
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:55.381Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "relativePath": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:55.446Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "relativePath": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "language": "jsonc",
+      "lineCount": 6,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 7,
+        "character": 1
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:55.448Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "relativePath": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "language": "jsonc",
+      "lineCount": 6,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 7,
+        "character": 1
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:09:55.448Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "relativePath": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "language": "jsonc",
+      "lineCount": 6,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:10:12.653Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:10:12.653Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:10:20.170Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "language": "jsonc",
+      "lineCount": 15,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:10:20.479Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:10:28.033Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:10:28.033Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:10:39.287Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:10:55.647Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\index.html",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\index.html",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:17.589Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "language": "jsonc",
+      "lineCount": 15,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 9,
+        "character": 3
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:17.645Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:35.758Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\firebase-applet-config.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:35.758Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\metadata.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:35.759Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:35.759Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:38.135Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_open",
+      "file": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "language": "jsonc",
+      "lineCount": 1,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:38.148Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "language": "jsonc",
+      "lineCount": 15,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 9,
+        "character": 3
+      },
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 498,
+          "rangeLength": 0,
+          "lineCountDelta": 14,
+          "likelyAI": true,
+          "changeText": "{\r\n    // Use IntelliSense to learn about possible attributes.\r\n    // Hover to view descriptions of existing attributes.\r\n    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387\r\n    \"version\": \"0.2.0\",\r\n    \"configurations\": [\r\n        {\r\n            \"type\": \"chrome\",\r\n            \"request\": \"launch\",\r\n            \"name\": \"Launch Chrome against localhost\",\r\n            \"url\": \"http://localhost:8080\",\r\n            \"webRoot\": \"${workspaceFolder}\"\r\n        }\r\n    ]\r\n}",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:11:38.152Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "language": "jsonc",
+      "lineCount": 15,
+      "isDirty": true,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 9,
+        "character": 3
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:38.208Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:38.636Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "language": "jsonc",
+      "lineCount": 15,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 9,
+        "character": 3
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:38.647Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "language": "jsonc",
+      "lineCount": 15,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": {
+        "line": 9,
+        "character": 3
+      },
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:11:38.648Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "file_edit",
+      "file": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\launch.json",
+      "language": "jsonc",
+      "lineCount": 15,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": [
+        {
+          "textLength": 0,
+          "rangeLength": 0,
+          "lineCountDelta": 0,
+          "likelyAI": false,
+          "changeText": "",
+          "wasTruncated": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T17:12:31.983Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\package.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:12:55.362Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "relativePath": "c\\Users\\Rishi\\AppData\\Roaming\\Antigravity IDE\\User\\settings.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    },
+    {
+      "timestamp": "2026-11-30T17:13:20.264Z",
+      "sessionId": "26bbeda3-87dc-41df-94ec-dc16556a497f",
+      "eventType": "diagnostic_change",
+      "file": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "relativePath": "c\\Users\\Rishi\\Downloads\\smart system 1\\.vscode\\launch.json",
+      "language": "unknown",
+      "lineCount": 0,
+      "isDirty": false,
+      "isUntitled": false,
+      "cursorPosition": null,
+      "selectionLength": 0,
+      "changes": []
+    }
+  ],
+  "metadata": {
+    "version": "1.3.0",
+    "trigger": "deactivation",
+    "memoryUsage": 164874
+  }
+}
